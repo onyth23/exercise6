@@ -1,2 +1,2 @@
 print("1")
-var = 5
+var = 2
